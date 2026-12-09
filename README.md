@@ -35,6 +35,17 @@ Smart energiovervåking, strømpriser og elbillading.
 
 [Live demo](https://gumini358.github.io/oygarden-energy/) | [GitHub](https://github.com/Gumini358/oygarden-energy)
 
+### 🏛️ ØYGARDEN DIGITAL
+
+Responsiv administrasjonsoversikt med brukere,
+innlegg, oppgaver og favoritter.
+
+**Teknologier:** JavaScript, Vite, Axios, REST API,
+ES6 Modules, LocalStorage og CI/CD.
+
+[Live demo](https://gumini358.github.io/oygarden-digital/) |
+[GitHub](https://github.com/Gumini358/oygarden-digital)
+
 ### 🏡 MIN ØYGARDEN
 
 Et lokalt digitaliseringsprosjekt med fokus på fullstack-utvikling.
